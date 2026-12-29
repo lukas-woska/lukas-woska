@@ -24,4 +24,4 @@ Experienced in system migrations, performance optimization, monitoring, troubles
 
 ## Connect
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/lukas-woska-7851a4193/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/lukas-woska/)
